@@ -1,0 +1,125 @@
+{
+  "suite": "Official Open Shop Scheduling Problem (OSSP) 112-Instance Suite: Taillard (1993) [60] + Brucker et al. (1997) [52]",
+  "n_instances": 112,
+  "n_taillard": 60,
+  "n_brucker": 52,
+  "verified_certs": 112,
+  "verification_drift": 0,
+  "ablation_1t": {
+    "lpt_list_greedy": {
+      "n_runs": 224,
+      "mean_gap_pct": 11.754611,
+      "median_gap_pct": 11.812945,
+      "n_hit_opt": 4,
+      "mean_sec": 0.0012
+    },
+    "random_key_ls": {
+      "n_runs": 224,
+      "mean_gap_pct": 5.07054,
+      "median_gap_pct": 5.529193,
+      "n_hit_opt": 48,
+      "mean_sec": 0.2824
+    },
+    "tabu_nopr": {
+      "n_runs": 224,
+      "mean_gap_pct": 3.761964,
+      "median_gap_pct": 3.151194,
+      "n_hit_opt": 44,
+      "mean_sec": 0.3248
+    },
+    "prism": {
+      "n_runs": 224,
+      "mean_gap_pct": 1.278291,
+      "median_gap_pct": 0.224467,
+      "n_hit_opt": 100,
+      "mean_sec": 0.26
+    }
+  },
+  "wilcoxon_1t_vs_prism": {
+    "lpt_list_greedy": {
+      "n_pairs": 224,
+      "wins": 220,
+      "ties": 4,
+      "losses": 0,
+      "mean_diff_pct": 10.47632,
+      "wilcoxon_stat": 24310.0,
+      "p_value_one_sided": 3.787575901429521e-38
+    },
+    "random_key_ls": {
+      "n_pairs": 224,
+      "wins": 172,
+      "ties": 48,
+      "losses": 4,
+      "mean_diff_pct": 3.792249,
+      "wilcoxon_stat": 15560.0,
+      "p_value_one_sided": 8.146820866994333e-31
+    },
+    "tabu_nopr": {
+      "n_pairs": 224,
+      "wins": 169,
+      "ties": 48,
+      "losses": 7,
+      "mean_diff_pct": 2.483674,
+      "wilcoxon_stat": 15384.0,
+      "p_value_one_sided": 1.5943616366442423e-29
+    }
+  },
+  "deep_push_112": {
+    "n_verified": 112,
+    "n_hit_opt": 97,
+    "hit_opt_rate_pct": 86.6071,
+    "n_beat_opt": 0,
+    "n_proved_by_nat_lb": 52,
+    "mean_gap_pct": 0.07943,
+    "median_gap_pct": 0.0,
+    "max_gap_pct": 1.179941,
+    "total_tabu_iters": 46200869,
+    "total_moves_eval": 1693028470,
+    "total_block_shifts": 34205614,
+    "total_pr_runs": 17242
+  },
+  "suite_summary_112": {
+    "taillard": {
+      "n_instances": 60,
+      "n_hit_opt": 58,
+      "n_beat_opt": 0,
+      "n_proved_by_nat_lb": 39,
+      "mean_gap_pct": 0.009162,
+      "max_gap_pct": 0.381679
+    },
+    "brucker": {
+      "n_instances": 52,
+      "n_hit_opt": 39,
+      "n_beat_opt": 0,
+      "n_proved_by_nat_lb": 13,
+      "mean_gap_pct": 0.160508,
+      "max_gap_pct": 1.179941
+    }
+  },
+  "tier_summary_112": {
+    "taillard_small_4_7": {
+      "n_instances": 30,
+      "n_hit_opt": 29,
+      "mean_gap_pct": 0.012723,
+      "max_gap_pct": 0.381679
+    },
+    "taillard_large_10_20": {
+      "n_instances": 30,
+      "n_hit_opt": 29,
+      "mean_gap_pct": 0.005602,
+      "max_gap_pct": 0.168067
+    },
+    "brucker_j3_j5": {
+      "n_instances": 26,
+      "n_hit_opt": 26,
+      "mean_gap_pct": 0.0,
+      "max_gap_pct": 0.0
+    },
+    "brucker_j6_j8": {
+      "n_instances": 26,
+      "n_hit_opt": 13,
+      "mean_gap_pct": 0.321016,
+      "max_gap_pct": 1.179941
+    }
+  }
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-OSSP-PRISM or its 112 verified Open Shop certificates, please cite this work."
+title: "BW-OSSP-PRISM: Clean-Room Native C++20/OpenMP Solver Across All 112 Official Taillard and Brucker Open Shop Scheduling Benchmarks"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-27"
+license: "MIT"
+url: "https://github.com/c1theo/BW-OSSP-PRISM"
+repository-code: "https://github.com/c1theo/BW-OSSP-PRISM"
